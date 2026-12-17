@@ -1,0 +1,13 @@
+{
+  "name": "labs3-tools",
+  "owner": { "name": "LABS3.0 팀" },
+  "metadata": { "description": "LABS3.0 팀 공용 Claude Code 도구 모음" },
+  "plugins": [
+    {
+      "name": "labs3-qa",
+      "source": "./plugins/labs3-qa",
+      "description": "BB30 부_검수 테스트 진행·게시·전달·완료 흐름 스킬",
+      "version": "1.0.0"
+    }
+  ]
+}
