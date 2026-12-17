@@ -1,6 +1,6 @@
 {
   "name": "labs3-qa",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "BB30 부_검수 테스트 진행·게시·전달·완료 흐름 스킬",
   "author": { "name": "LABS3.0 팀" }
 }
